@@ -21,7 +21,8 @@ The project combines several engineering fields:
 ## 2. Project Team
 
 - **Hossam Ragab** – Team Leader, Embedded Systems, Data Collection and Machine Learning
-- **Md Mohiuddin Mollah** – Web Dashboard Development
+- **Md Mohiuddin Mollar –Embedded Systems
+- Leslie Mbunda- Web Dashboard Development
 
 **University:** Savonia University of Applied Sciences
 
